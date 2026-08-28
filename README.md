@@ -1,7 +1,7 @@
 # Brick Game - Battle Tank WW II
 
 <p align="center">
-  <img src="assets/capa.png" alt="Capa do Jogo" width="600px"/>
+  <img src="assets/imagens_extras/capa.png" alt="Capa do Jogo" width="600px"/>
 </p>
 
 Projeto de Computação Gráfica em C++ com OpenGL/GLUT.
@@ -17,8 +17,8 @@ Se você quer apenas jogar sem precisar compilar o código:
 ## 📸 Capturas de Tela
 
 <p align="center">
-  <img src="assets/fase1.png" alt="Fase 1" width="48%"/>
-  <img src="assets/fase2.png" alt="Fase 2" width="48%"/>
+  <img src="assets/imagens_extras/fase1.png" alt="Fase 1" width="48%"/>
+  <img src="assets/imagens_extras/fase2.png" alt="Fase 2" width="48%"/>
 </p>
 
 ---
