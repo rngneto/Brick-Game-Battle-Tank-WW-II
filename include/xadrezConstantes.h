@@ -1,0 +1,6 @@
+#ifndef XADREZ_CONSTANTES_H
+#define XADREZ_CONSTANTES_H
+
+constexpr float ESCALA_PECAS_XADREZ = 2.5f;
+
+#endif // XADREZ_CONSTANTES_H

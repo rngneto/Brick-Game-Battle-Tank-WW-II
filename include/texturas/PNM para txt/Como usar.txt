@@ -1,0 +1,13 @@
+/*
+
+:F // local onde está este aquivo
+
+cd "Texturas"
+
+g++ -std=c++17 PNM-to-txt.cpp -o pnm_to_txt.exe
+
+./pnm_to_txt.exe
+
+*/
+
+Basta colocar os arquivos .pnm no mesmo diretório de PNM-to-txt.cpp e compilar

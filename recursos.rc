@@ -1,0 +1,37 @@
+#include <windows.h>
+
+// 1. Ícone principal do executável
+IDI_MYICON ICON "brick.ico"
+
+// 2. Informações de Versão e Propriedades do Executável
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  2,0,0,0
+FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        // Código de idioma: 0416 = Português (Brasil), 04B0 = Unicode (UTF-16)
+        BLOCK "041604b0"
+        BEGIN
+            VALUE "CompanyName",      "Neto Games"
+            VALUE "FileDescription",  "Jogo de Tanque FEB"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "Battle Tank"
+            VALUE "LegalCopyright",   "© 2026 Neto Games. Todos os direitos reservados."
+            VALUE "OriginalFilename", "Jogo.exe"
+            VALUE "ProductName",      "Jogo Didatico"
+            VALUE "ProductVersion",   "2.0.0.0"
+            VALUE "Comments",         "Desenvolvido em C++ / OpenGL"
+        END
+    END
+
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0416, 0x04B0
+    END
+END

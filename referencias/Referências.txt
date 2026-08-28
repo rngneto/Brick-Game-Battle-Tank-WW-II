@@ -1,0 +1,41 @@
+Estado Pensante
+https://www.youtube.com/@EstadoPensante/videos
+
+C++ OpenGL 3D Tutorial
+https://www.youtube.com/playlist?list=PL6xSOsbVA1eYSZTKBxnoXYboy7wc4yg-Z
+
+Criando jogo em C/C++ (SDL e OpenGL) - #8 Colisão simples (hora da magia)
+https://www.youtube.com/watch?v=44dqr0o0xow&ab_channel=EstadoPensante
+
+Criando jogo em C/C++ (SLD e OpenGL) - #10 Colisão com os blocos
+https://www.youtube.com/watch?v=Sxs8eVXJe8E&ab_channel=EstadoPensante
+
+Colisões
+https://pati.arisa.com.br/wiki/index.php/Colisões
+
+Picking with custom Ray-OBB function
+https://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-custom-ray-obb-function/
+https://github.com/opengl-tutorials/ogl/blob/master/misc05_picking/misc05_picking_custom.cpp
+
+Collision detection
+https://learnopengl.com/In-Practice/2D-Game/Collisions/Collision-detection
+
+AABB 2D Collision Detection opengl c++
+https://www.youtube.com/watch?v=fRh5U-BwX6A
+https://github.com/sho3la/Learn-Computer-Graphics 11#
+
+Detecção%de%Colisão%
+https://www.inf.pucrs.br/~pinho/EspJogos/AulaColisao/Colisao.pptx.pdf
+
+Criando jogo em C/C++ (SDL e OpenGL) - #8 Colisão simples (hora da magia)
+https://www.youtube.com/watch?v=44dqr0o0xow
+
+ÓTIMA
+Detecção de Colisão 2D
+https://developer.mozilla.org/pt-BR/docs/Games/Techniques/2D_collision_detection
+
+Sounds of GTA San Andreas
+https://www.youtube.com/watch?v=FR73NHoHaKY
+
+Anti Aliasing
+https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing

@@ -1,0 +1,16 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Rodar Jogo",
+            "command": "${workspaceFolder}\\RUN.bat",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Compila e executa o jogo usando o RUN.bat."
+        }
+    ]
+}
